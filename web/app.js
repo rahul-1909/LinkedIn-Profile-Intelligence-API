@@ -1,5 +1,5 @@
 /**
- * LinkedIn Profile Intelligence — Apple Liquid Glass UI Dashboard
+ * LinkedIn Profile Intelligence — Profile Intelligence UI Dashboard
  * Built with FastAPI + LinkedIn Voyager REST Engine.
  * Author: Rahul (https://github.com/rahul-1909)
  */
